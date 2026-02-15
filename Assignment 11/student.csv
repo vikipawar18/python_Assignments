@@ -1,0 +1,9 @@
+
+StudentID,Name,Age,Class,Section,Marks_AI,Marks_python,Marks_ML,Total,Grade
+S001,Nikhil Divekar,21,DAI,A,100,82,74,234,B
+S002,Pratush saxsena,22,DAI,A,92,88,95,275,A
+S003,Krishna Bhai,25,DAI,A,67,72,70,209,C
+S004,Sankalp machale,27,DAI,A,85,79,88,252,B
+S005,Karan Bansal,22,DAI,A,58,65,60,183,D
+S006,Shreyas panda,22,DAI,A,90,94,89,273,A
+S007,Aryan Bhai,21,DAI,A,76,80,79,235,B

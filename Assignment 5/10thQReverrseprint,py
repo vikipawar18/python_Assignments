@@ -1,0 +1,13 @@
+
+#Write a program to print each line of a file in reverse 
+#order.
+
+with open("count_line.txt", "r") as f:
+
+    liens = f.readlines()
+
+    #print(liens[ : : -1]) reverse order print all list
+
+    for line in reversed(liens):
+
+        print(line)

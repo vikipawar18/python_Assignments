@@ -1,0 +1,14 @@
+import mymod 
+
+print('''1. Count characters
+2. Count Lines
+3. Count characters and lines
+''')
+n = int(input("Enter choice(1/2/3): "))
+fname = input("Enter the filename: ")
+if n == 1:
+    mymod.countname(fname)
+elif n== 2:
+    mymod.countlines(fname)
+else:
+    mymod.test(fname)

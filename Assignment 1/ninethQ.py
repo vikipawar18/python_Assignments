@@ -1,0 +1,13 @@
+
+#Q8: Write a Python program to print the following string in a specific format
+
+string = """Twinkle, twinkle, little star,
+                                     How I wonder what you are!
+                                                      Up above the world so high,
+                                                      Like a diamond in the sky.
+                    Twinkle, twinkle, little star,
+                                    How I wonder what you are """
+
+print(string)
+
+# we dont need to do \n\ means -- next line and continue to this sentence  because we are using  three qoute 
